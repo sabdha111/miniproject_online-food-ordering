@@ -1,0 +1,28 @@
+.brand-name {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #ff5722; /* orange theme */
+  margin-left: 8px;
+  letter-spacing: 0.5px;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.signin-btn {
+  background-color: #ff5722;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.signin-btn:hover {
+  background-color: #e64a19;
+}
+
